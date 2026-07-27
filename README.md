@@ -211,7 +211,6 @@ npx supabase gen types typescript --linked > src/types/database.ts
 | [`docs/modules/reports.md`](./docs/modules/reports.md) | KPIs y gráficos de facturación |
 | [`docs/modules/import.md`](./docs/modules/import.md) | Importación CSV masiva |
 | [`docs/modules/superadmin.md`](./docs/modules/superadmin.md) | Panel global, suspensión de cuentas |
-| [`docs/guides/local-setup.md`](./docs/guides/local-setup.md) | Setup paso a paso |
 | [`docs/guides/supabase-setup.md`](./docs/guides/supabase-setup.md) | Configuración de Supabase desde cero |
 | [`docs/guides/add-new-module.md`](./docs/guides/add-new-module.md) | Patrón para agregar un feature nuevo |
 | [`docs/decisions/001-zod-default-removal.md`](./docs/decisions/001-zod-default-removal.md) | ADR: por qué no se usa `.default()` en Zod |
